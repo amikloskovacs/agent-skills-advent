@@ -26,7 +26,7 @@ Vet every skill before installing it, including these ones.
 | --- | --- | --- | --- |
 | 1 | Tue 1 December 2026 | [Skill or agent?](day-01/skill-or-agent/SKILL.md) | Decide whether new work is a skill on an existing agent or a new agent |
 | 2 | Wed 2 December 2026 | [Handoff notes](day-02/handoff-notes/SKILL.md) | Write a short HANDOFF.md before a run stops or you switch tools |
-| 3 | Coming 3 December 2026 | Freshness check | Alert if the last successful publish is older than N hours |
+| 3 | Thu 3 December 2026 | [Freshness check](day-03/freshness-check/SKILL.md) | Alert if the last successful publish is older than N hours |
 | 4 | Coming 4 December 2026 | Claim and evidence review | Check that a draft’s claims are supported by supplied evidence |
 | 5 | Coming 5 December 2026 | Output contract and stop condition | Write the output contract and two-failure stop condition |
 | 6 | Coming 6 December 2026 | Support triage | Route a ticket, draft a cited reply, hand hard cases to a person |
